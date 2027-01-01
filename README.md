@@ -172,6 +172,7 @@ I build practical tools, thoughtful interfaces, and experiments that help me und
 ### Recent Activity & Projects
 
 <!-- RECENT_ACTIVITY_MANUAL -->
+- **Dec 28, 2026 · [Radio DIAL](https://github.com/rogeryeoh49-bot/Radio-DIAL)** 📻 — [Clarified current and planned VI Radio keyboard controls in the English and Chinese READMEs](https://github.com/rogeryeoh49-bot/Radio-DIAL/commit/25d96b4876f6fddc2f89f959f138ffeeae500ec3).
 - **Nov 24, 2026 · [Radio DIAL](https://github.com/rogeryeoh49-bot/Radio-DIAL)** 📻 — [Added interactive onboarding and Self Radio](https://github.com/rogeryeoh49-bot/Radio-DIAL/commit/8507de73d2ed2dde412dd5f753dc38216a587638).
 - **Nov 10, 2026 · [FrameFloat](https://github.com/rogeryeoh49-bot/FrameFloat)** 🖥️ — [Released v1.1.0 with a mini overlay and hover fade](https://github.com/rogeryeoh49-bot/FrameFloat/commit/d0f0e736f6686c49b621e43fb086a06fec2cb3f0).
 
